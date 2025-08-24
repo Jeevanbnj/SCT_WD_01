@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Provider Landing Page</title>
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background: #222;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav .logo {
+      color: white;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    nav ul li {
+      margin-left: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      padding: 8px 15px;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+
+    /* Different Colors for Each Menu */
+    nav ul li:nth-child(1) a { background: #ff595e; color: white; }
+    nav ul li:nth-child(1) a:hover { background: #ff8085; }
+
+    nav ul li:nth-child(2) a { background: #ffca3a; color: black; }
+    nav ul li:nth-child(2) a:hover { background: #ffe066; }
+
+    nav ul li:nth-child(3) a { background: #8ac926; color: white; }
+    nav ul li:nth-child(3) a:hover { background: #a8e063; }
+
+    nav ul li:nth-child(4) a { background: #1982c4; color: white; }
+    nav ul li:nth-child(4) a:hover { background: #3ca0e6; }
+
+    nav ul li:nth-child(5) a { background: #6a4c93; color: white; }
+    nav ul li:nth-child(5) a:hover { background: #8e69bf; }
+
+    /* Section Styling */
+    section {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    #home { background: #ff595e; }
+    #courses { background: #ffca3a; color: black; }
+    #about { background: #8ac926; }
+    #contact { background: #1982c4; }
+    #faq { background: #6a4c93; }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        background: #222;
+        position: absolute;
+        top: 60px;
+        right: -100%;
+        width: 200px;
+        transition: right 0.3s ease;
+      }
+
+      nav ul.show {
+        right: 0;
+      }
+
+      nav ul li {
+        margin: 15px 0;
+      }
+
+      .menu-toggle {
+        display: block;
+        cursor: pointer;
+        font-size: 1.8rem;
+        color: white;
+      }
+    }
+
+    .menu-toggle {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">EduCourses</div>
+    <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+    <ul id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </nav>
+
+  <!-- Sections -->
+  <section id="home">
+    <h1>Welcome to EduCourses</h1>
+  </section>
+
+  <section id="courses">
+    <h1>Explore Our Courses</h1>
+  </section>
+
+  <section id="about">
+    <h1>About Us</h1>
+  </section>
+
+  <section id="contact">
+    <h1>Contact Us</h1>
+  </section>
+
+  <section id="faq">
+    <h1>Frequently Asked Questions</h1>
+  </section>
+
+  <!-- Script -->
+  <script>
+    function toggleMenu() {
+      document.getElementById("menu").classList.toggle("show");
+    }
+  </script>
+
+</body>
+</html>
